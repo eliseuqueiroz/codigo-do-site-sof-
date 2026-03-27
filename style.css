@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  transition: 0.3s;
+}
+
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.hero {
+  height: 90vh;
+  background: url("https://images.unsplash.com/photo-1618220179428-22790b461013") no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 60px;
+  color: white;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+.hero div {
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 20px;
+}
+.hero {
+  animation: zoom 20s infinite alternate;
+}
+
+@keyframes zoom {
+  from { background-size: 100%; }
+  to { background-size: 110%; }
+}
+
+.topbar {
+  display: flex;
+  gap: 10px;
+  padding: 15px;
+  flex-wrap: wrap;
+}
+
+input, select, button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: #f3eee7;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.dark .card {
+  background: #1e1e1e;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.content {
+  padding: 10px;
+}
+
+.price {
+  font-weight: bold;
+}
+
+button.buy {
+  width: 100%;
+  background: green;
+  color: white;
+  margin-top: 10px;
+  cursor: pointer;
+}

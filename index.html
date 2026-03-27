@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>J.E Interiores</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="hero">
+    <div>
+      <h1>J.E Interiores</h1>
+      <p>Conforto e estilo para sua casa</p>
+    </div>
+  </div>
+
+  <div class="topbar">
+    <input type="text" id="busca" placeholder="Buscar produto...">
+
+    <select id="filtro">
+      <option value="todos">Todos</option>
+      <option value="sofa">Sofás</option>
+      <option value="mesa">Mesas</option>
+      <option value="poltrona">Poltronas</option>
+    </select>
+
+    <button onclick="toggleDark()">🌙 Modo Escuro</button>
+  </div>
+
+  <div class="grid" id="catalogo"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
